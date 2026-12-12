@@ -2,7 +2,7 @@
 <html>
 <head>
     <title>Explore Bangladesh | Homepage</title>
-    <link rel="stylesheet" href="../../ankstyle.css">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
 <body>
     <header class="site-header">
@@ -10,7 +10,7 @@
             <h1 id="main-heading">Explore Bangladesh</h1>
             <p class="tagline">Every District, Every Journey, One Platform.</p>
             <nav class="main-nav" aria-label="Main navigation">
-                <a class="active" href="homepage.html">Home</a>
+                <a class="active" href="homepage.php">Home</a>
                 <a href="#destinations">Destinations</a>
                 <a href="#experiences">Features</a>
             </nav>
@@ -24,8 +24,8 @@
                 <h2>Find your next great journey.</h2>
                 <p>Explore beautiful destinations, share your travel stories, connect with local tour guides, and discover hotels and restaurants across Bangladesh.</p>
                 <div class="button-row">
-                    <a class="button" href="../../Register/register.html">Create an Account</a>
-                    <a class="button" href="../../Login/login.html">Login</a>
+                    <a class="button" href="../../Register/register.php">Create an Account</a>
+                    <a class="button" href="../../Login/login.php">Login</a>
                 </div>
             </div>
             <div class="hero-art">

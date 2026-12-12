@@ -2,7 +2,7 @@
 <html>
 <head>
     <title>Explore Bangladesh | Registration</title>
-    <link rel="stylesheet" href="../ankstyle.css">
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <header class="site-header compact-header">
@@ -36,7 +36,7 @@
                 <div >03</div>
                 <h2>Hotel and Restaurant Owner</h2>
                 <p>Share your business location, facilities, prices, contact information, and services.</p>
-                <a class="button" href="../Business/business-register.html">Business Registration</a>
+                <a class="button" href="../Business/business-register.php">Business Registration</a>
             </section>
             <section class="account-card">
                 <div >04</div>
@@ -46,7 +46,7 @@
             </section>
         </div>
 
-        <p class="page-links"><a href="../Homepage/View/homepage.html">← Back to Homepage</a> <span>|</span> <a href="../Login/login.html">Login to your account</a></p>
+        <p class="page-links"><a href="../Homepage/View/homepage.php">← Back to Homepage</a> <span>|</span> <a href="../Login/login.php">Login to your account</a></p>
     </main>
 
     <footer class="site-footer">
