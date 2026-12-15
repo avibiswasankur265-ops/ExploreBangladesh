@@ -1,0 +1,373 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: whitesmoke;
+    color: darkslategray;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Shared sticky heading */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: darkslategray;
+    color: white;
+    padding: 18px 0;
+    border-bottom: 4px solid goldenrod;
+}
+
+#main-heading {
+    margin: 0;
+    font-size: 30px;
+}
+
+.main-nav {
+    margin-top: 14px;
+}
+
+.main-nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    margin: 2px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: seagreen;
+}
+
+.tagline {
+    color: honeydew;
+    margin: 8px 0 0;
+}
+
+.panel,
+.account-card,
+.form-section,
+.destination-card {
+    background-color: white;
+    border: 1px solid gainsboro;
+    border-radius: 6px;
+    box-shadow: 0 2px 5px lightgray;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-text {
+    width: 65%;
+}
+
+.hero-art {
+    width: 30%;
+    text-align: center;
+    padding: 10px;
+}
+
+.hero-art img {
+    max-width: 100%;
+}
+
+.destination-grid,
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.destination-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-content h3,
+.feature-item h3 {
+    color: seagreen;
+}
+
+.feature-item {
+    background-color: mintcream;
+    border-left: 4px solid goldenrod;
+    padding: 15px;
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.account-card {
+    min-height: 310px;
+    margin: 0;
+}
+
+.account-card p {
+    min-height: 75px;
+}
+
+.account-card .button {
+    margin-top: 8px;
+}
+
+.button {
+    display: inline-block;
+    background-color: seagreen;
+    color: white;
+    text-decoration: none;
+    border: 1px solid seagreen;
+    border-radius: 5px;
+    padding: 10px 15px;
+    margin: 4px 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: darkgreen;
+}
+
+.page-links {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.page-links a {
+    color: seagreen;
+}
+
+.page-links a:hover {
+    color: darkgreen;
+}
+
+.form-page {
+    max-width: 900px;
+}
+
+.form-section {
+    padding: 20px;
+}
+
+.form-section legend {
+    color: seagreen;
+    font-weight: bold;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.form-field {
+    min-width: 0;
+    margin-bottom: 8px;
+}
+
+.form-field.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-field label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid lightgray;
+    font-family: Arial, sans-serif;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid darkseagreen;
+}
+
+.form-actions {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.site-footer {
+    background-color: darkslategray;
+    color: honeydew;
+    text-align: center;
+    padding: 25px 0;
+}
+
+.site-footer a {
+    color: khaki;
+}
+
+.site-footer a:hover {
+    color: white;
+}
+
+/* JavaScript form validation messages */
+.validation-message {
+    color: red;
+    font-weight: bold;
+}
+
+/* Simple CSS for Login Page - based on lecture slides */
+
+.login-page, .login-page * {
+    font-family: Arial, sans-serif;
+    box-sizing: content-box;
+}
+
+.login-page {
+    background-color: #eaf5ee;
+    color: #222222;
+    font-size: 16px;
+    margin: 20px;
+    overflow-x: visible;
+}
+
+.login-page h1 {
+    color: darkgreen;
+    text-align: center;
+}
+
+.login-page p {
+    text-align: center;
+}
+
+.login-page .page-shell {
+    background-color: white;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px #cccccc;
+    margin: 30px auto;
+    padding: 15px;
+    max-width: 550px;
+    overflow: auto;
+}
+
+.login-page fieldset {
+    background-color: white;
+    border: 2px solid green;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 20px;
+    position: relative;
+}
+
+.login-page legend {
+    color: darkgreen;
+    font-weight: bold;
+}
+
+.login-page label {
+    color: #333333;
+}
+
+.login-page input, .login-page select {
+    padding: 8px;
+    border: 1px solid gray;
+    border-radius: 3px;
+}
+
+.login-page input[type="email"], .login-page input[type="password"] {
+    width: 250px;
+}
+
+.login-page select {
+    width: 270px;
+}
+
+.login-page input[type="submit"], .login-page input[type="reset"] {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: 1px solid green;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-page input[type="reset"] {
+    background-color: gray;
+    border-color: gray;
+}
+
+.login-page .brand-mark {
+    color: green;
+    font-weight: bold;
+}
+
+.login-page .page-title {
+    margin: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.login-page .subtitle {
+    color: gray;
+}
+
+.login-page .form-table {
+    max-width: 450px;
+    border-spacing: 0;
+}
+
+.login-page .form-table td {
+    padding: 8px;
+}
+
+.login-page .label-cell {
+    width: 150px;
+}
+
+.login-page .bottom-links {
+    padding: 10px;
+}
+
+.login-page a {
+    color: green;
+    transition: color 0.3s;
+}
+
+.login-page #account-type {
+    background-color: #f7fff8;
+}
+
+.login-page input[type="submit"]:hover {
+    background-color: darkgreen;
+}
+
+.login-page input[type="reset"]:hover {
+    background-color: #444444;
+}
+
+.login-page a:hover {
+    color: darkgreen;
+}

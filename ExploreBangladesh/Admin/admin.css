@@ -1,0 +1,125 @@
+/* Admin page design - same simple selector and property format */
+
+body {
+    background-color: #eef3f8;
+    color: #263746;
+}
+
+.site-header {
+    background-color: #18324b;
+    border-bottom: 4px solid #d18b47;
+}
+
+.tagline {
+    color: #dce8f2;
+}
+
+.form-page {
+    max-width: 940px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.form-page h2 {
+    color: #18324b;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.form-section {
+    background-color: #ffffff;
+    border: 1px solid #cbd8e3;
+    border-left: 5px solid #397a91;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px #d5dfe8;
+    padding: 22px;
+    margin-bottom: 22px;
+}
+
+.form-section legend {
+    color: #285f76;
+    font-weight: bold;
+    padding: 0 8px;
+}
+
+.form-field label {
+    color: #263f52;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    background-color: #f8fbfd;
+    color: #263746;
+    border: 1px solid #b9c9d6;
+    border-radius: 4px;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: 2px solid #6aa6b8;
+    background-color: white;
+}
+
+.form-field input[type="checkbox"] {
+    width: auto;
+    accent-color: #397a91;
+}
+
+.form-field input[type="file"] {
+    background-color: #f8fbfd;
+}
+
+.button {
+    background-color: #285f76;
+    border: 1px solid #285f76;
+    border-radius: 4px;
+    padding: 11px 19px;
+}
+
+.button:hover {
+    background-color: #18324b;
+}
+
+.reset-button {
+    background-color: #a66b42;
+    border-color: #a66b42;
+}
+
+.reset-button:hover {
+    background-color: #80502f;
+}
+
+.validation-message {
+    color: #b13d3d;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+#admin-message {
+    text-align: center;
+    margin-top: 16px;
+}
+
+.page-links a {
+    color: #285f76;
+}
+
+.page-links a:hover {
+    color: #a66b42;
+}
+
+@media screen and (max-width: 650px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-page {
+        width: 95%;
+    }
+
+    .form-section {
+        padding: 16px;
+    }
+}
