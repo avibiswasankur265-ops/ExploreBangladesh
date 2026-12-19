@@ -1,0 +1,68 @@
+.admin-register {
+    background: #eef0f7;
+    color: #363952;
+}
+.admin-register .site-header {
+    position: static;
+    background: #42476a;
+    border-bottom: 4px solid #a2a8ca;
+    text-align: center;
+}
+.admin-register h1 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+.admin-register #admin-form {
+    max-width: 800px;
+    width: 100%;
+    margin: 24px auto;
+    box-shadow: 0 3px 12px #36395212;
+}
+.admin-register fieldset {
+    border: 1px solid #ccd0df;
+    border-radius: 6px;
+    margin: 0 0 18px;
+    padding: 16px;
+}
+.admin-register legend {
+    font-weight: bold;
+    color: #42476a;
+    padding: 0 8px;
+}
+.admin-register .admin-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 18px;
+}
+.admin-register label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+.admin-register #admin-form input:not([type=checkbox]):not([type=submit]):not([type=reset]),
+.admin-register #admin-form select, .admin-register #admin-form textarea {
+    display: block;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #c4c8db;
+    border-radius: 5px;
+    font: inherit;
+}
+.admin-register #admin-form textarea { resize: vertical; }
+.admin-register .confirm-label { margin-top: 12px; }
+.admin-register .button { background: #42476a; border-color: #42476a; }
+.admin-register .button:hover { background: #30354f; }
+.admin-register input[type=reset] {
+    padding: 10px 15px;
+    border: 1px solid #c4c8db;
+    background: #eef0f7;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.admin-register .admin-actions, .admin-register .register-links { text-align: center; }
+.admin-register a { color: #42476a; }
+.admin-register #admin-message { background: #eef0f7; padding: 12px; }
+@media (max-width: 600px) {
+    .admin-register .admin-fields { grid-template-columns: 1fr; }
+    .admin-register #admin-form { padding: 14px; }
+}

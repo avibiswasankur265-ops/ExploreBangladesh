@@ -1,0 +1,75 @@
+.tourguide-register {
+    background: #fbf3e8;
+    color: #513b24;
+}
+.tourguide-register .site-header {
+    position: static;
+    background: #805022;
+    border-bottom: 4px solid #e6b46a;
+}
+.tourguide-register h1 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+.tourguide-register .auth-form {
+    max-width: 730px;
+    margin: 26px auto 12px;
+    padding: 24px;
+    background: white;
+    border: 1px solid #e6d4bb;
+    border-left: 6px solid #c28b44;
+    border-radius: 8px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 20px;
+}
+.tourguide-register .auth-form > label {
+    margin: 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+.tourguide-register .auth-form input:not([type=submit]):not([type=reset]), .tourguide-register select, .tourguide-register textarea {
+    border: 1px solid #d6bea0;
+    border-radius: 4px;
+    background: #fffdfa;
+    margin-top: 6px;
+    font: inherit;
+}
+.tourguide-register .auth-form > p {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+.tourguide-register .button {
+    background: #805022;
+    border-color: #805022;
+    padding: 12px 24px;
+}
+.tourguide-register .button:hover { background: #633c18; }
+.tourguide-register .register-links { text-align: center; }
+.tourguide-register a { color: #805022; }
+@media (max-width: 600px) {
+    .tourguide-register .auth-form { grid-template-columns: 1fr; padding: 18px; }
+}
+
+.tourguide-register .full-field { grid-column: 1 / -1; }
+.tourguide-register .auth-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    resize: vertical;
+}
+.tourguide-register .register-action {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.tourguide-register .register-action input[type=reset] {
+    padding: 10px 15px;
+    border: 1px solid #d6bea0;
+    border-radius: 4px;
+    background: #fffdfa;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}

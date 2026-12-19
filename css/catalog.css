@@ -1,0 +1,35 @@
+body {background:#f6f8f5;}
+.public-layout {max-width:1280px;}
+.catalog-header {display:flex;justify-content:space-between;align-items:center;gap:16px;margin:6px 0 25px;padding:25px 28px;border-radius:15px;background:linear-gradient(100deg,#0d4536ee,#154b3ba5),url("../images/sylhet.jpeg") center/cover;color:#fff;}
+.catalog-header h1 {margin:9px 0;letter-spacing:-1px;font-size:clamp(30px,4vw,45px);}
+.catalog-header p {margin:6px 0 0;color:#e0efe6;max-width:600px;}
+.catalog-brand {color:#d2f3de;font-weight:bold;font-size:14px;}
+.catalog-account {display:flex;gap:8px;flex-wrap:wrap;align-items:center;}
+.catalog-controls {background:#fff;border:1px solid #dce6df;border-radius:13px;padding:19px;margin-bottom:20px;box-shadow:0 3px 14px #173d2d09;}
+.catalog-search {margin:0 0 18px;}
+.catalog-search label {font-size:14px;font-weight:bold;display:block;margin:0 0 7px;}
+.catalog-search>div {display:flex;gap:8px;}
+.catalog-search input {flex:1;min-width:0;}
+.catalog-nav {display:flex;gap:8px;flex-wrap:wrap;}
+.catalog-nav a {font-size:14px;border-radius:20px;padding:7px 13px;border:1px solid #dce8df;background:#f4f7f3;color:#345b49;}
+.catalog-nav a.active {color:white;background:#176549;border-color:#176549;}
+.catalog-nav a:hover {border-color:#176549;}
+#catalog-count {margin:13px 0 0;color:#617369;font-size:13px;}
+.catalog-section {padding:0;background:transparent;border:0;box-shadow:none;margin:25px 0;}
+.catalog-section h2 {font-size:25px;margin:0 0 15px;letter-spacing:-.4px;}
+.catalog-section .records {grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:18px;}
+.catalog-section .record {overflow:hidden;padding:17px;background:white;border:1px solid #dfe6df;box-shadow:0 3px 10px #173d2d0a;display:flex;flex-direction:column;}
+.catalog-section .record[hidden],.catalog-section[hidden],.catalog-empty[hidden] {display:none;}
+.catalog-section .record-image {height:185px;width:calc(100% + 34px);max-width:none;object-fit:cover;border-radius:0;margin:-17px -17px 15px;}
+.catalog-section .additional-photo {width:100%;height:130px;margin:10px 0 0;border-radius:8px;}
+.catalog-section .record h3 {font-size:20px;margin:2px 0 4px;line-height:1.28;}
+.catalog-section .record p {margin:5px 0;font-size:14px;line-height:1.5;color:#41584a;}
+.catalog-section .record .button {margin:14px 0 0;align-self:flex-start;}
+.listing-details {margin:12px 0 0;}
+.listing-details summary,.catalog-live summary {font-weight:bold;color:#176549;cursor:pointer;font-size:14px;}
+.catalog-live {padding:12px 16px;background:#fff;border:1px solid #dce8df;border-radius:8px;margin:10px 0;}
+.catalog-live input {display:block;width:100%;margin-top:10px;}
+.catalog-live label {font-size:14px;display:block;margin-top:10px;}
+.catalog-empty {background:#fff;padding:25px;border:1px dashed #b9c9bd;border-radius:12px;color:#536a5e;}
+@media(max-width:700px){.catalog-header{padding:20px;flex-direction:column;align-items:flex-start;}.catalog-controls{padding:13px;}.catalog-section .records{grid-template-columns:repeat(auto-fill,minmax(175px,1fr));}.catalog-section .record-image{height:160px;}.catalog-nav a{padding:6px 10px;font-size:13px;}}
+@media(max-width:460px){.catalog-section .records{grid-template-columns:1fr;}.catalog-section .record-image{height:195px;}.catalog-search>div{flex-direction:column;}}

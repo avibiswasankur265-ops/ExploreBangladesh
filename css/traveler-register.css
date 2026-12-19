@@ -1,0 +1,76 @@
+.traveler-register {
+    background: #edf6f0;
+    color: #234f3b;
+}
+.traveler-register .site-header {
+    position: static;
+    background: #286344;
+    border-bottom: 4px solid #a9d4af;
+    text-align: center;
+}
+.traveler-register h1 {
+    margin: 8px 0;
+    font-size: 28px;
+}
+.traveler-register .auth-form {
+    max-width: 650px;
+    margin: 26px auto 12px;
+    padding: 24px;
+    background: white;
+    border: 1px solid #c9e0d0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #234f3b12;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 20px;
+}
+.traveler-register .auth-form > label {
+    margin: 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+.traveler-register .auth-form input:not([type=submit]):not([type=reset]), .traveler-register select, .traveler-register textarea {
+    border: 1px solid #b6cdbd;
+    border-radius: 6px;
+    background: #fbfdfb;
+    margin-top: 6px;
+    font: inherit;
+}
+.traveler-register .register-action, .traveler-register .auth-form > p {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+.traveler-register .button {
+    flex: 1;
+    background: #286344;
+    border-color: #286344;
+}
+.traveler-register .button:hover { background: #1c4d33; }
+.traveler-register .register-links { text-align: center; }
+.traveler-register a { color: #286344; }
+@media (max-width: 600px) {
+    .traveler-register .auth-form { grid-template-columns: 1fr; padding: 18px; }
+}
+
+.traveler-register .full-field { grid-column: 1 / -1; }
+.traveler-register .auth-form textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    resize: vertical;
+}
+.traveler-register .register-action {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+.traveler-register .register-action input[type=reset] {
+    padding: 10px 15px;
+    border: 1px solid #b6cdbd;
+    border-radius: 6px;
+    background: #fbfdfb;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}

@@ -1,0 +1,8 @@
+body { color:#233b2f; background:#f0f5ef; }input,textarea,select { max-width:100%; }#admin-form { width:min(760px,94%); margin:auto; background:white; padding:24px; border-radius:12px; }#admin-form input:not([type=checkbox]):not([type=submit]):not([type=reset]),#admin-form select,#admin-form textarea { width:100%; } .validation-message { color:#a32e2e; } .success-message { color:#176549; } @media(max-width:650px) { .form-grid { grid-template-columns:1fr!important; } .page-shell { width:95%!important; } .form-table td { display:block; width:100%!important; } }
+
+.validation-message { display: block; margin-top: 4px; }
+
+.js-error { color: #a22323; display: block; font-size: 13px; }
+
+.auth-form > label { display:block; margin:12px 0; }
+.auth-form > label input, .auth-form > label select { display:block; width:100%; padding:10px; }

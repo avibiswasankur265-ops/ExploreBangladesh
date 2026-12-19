@@ -1,0 +1,5 @@
+.current-photo,.upload-preview {display:block;width:100%;max-width:240px;height:145px;object-fit:cover;border:1px solid #d5ded8;border-radius:9px;margin:10px 0;}
+.upload-preview[hidden] {display:none;}
+.upload-hint {display:block;font-size:12px;line-height:1.5;color:inherit;margin:5px 0;}
+input[type="file"] {max-width:100%;width:100%;background:#f8faf9;border:1px dashed #9baea3;border-radius:8px;padding:10px;cursor:pointer;}
+input[type="file"]::file-selector-button {border:0;background:#e1eae5;color:#214739;padding:8px 12px;border-radius:5px;margin-right:8px;cursor:pointer;}
